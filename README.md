@@ -118,3 +118,7 @@ Please select a mode:
 - **Database**: MySQL
 - **Connectivity**: JDBC
 - **Authentication**: Role-based access control
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE) for details.
